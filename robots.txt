@@ -1,0 +1,9 @@
+# robots.txt — Niemiecki mit Mark
+# Zezwalamy wszystkim robotom (w tym robotom AI: GPTBot, ClaudeBot,
+# PerplexityBot, Google-Extended) na indeksowanie całej witryny.
+
+User-agent: *
+Allow: /
+
+# Lokalizacja mapy strony
+Sitemap: https://niemieckimitmark.pl/sitemap.xml
